@@ -1,0 +1,79 @@
+Hola Dani, este es un mini GPT.
+Los modelos grandes son más complejos, pero este funciona.
+La inteligencia artificial aprende patrones.
+Los patrones sirven para predecir palabras.
+Esto es solo una prueba.
+
+inteligencia
+aprendizaje
+modelo
+entrenamiento
+datos
+patrón
+predicción
+palabra
+frase
+contexto
+token
+vector
+embeddings
+red neuronal
+capa
+parámetro
+regularización
+validación
+prueba
+precisión
+recall
+f1
+error
+ruido
+limpieza de datos
+anotación
+etiqueta
+corpus
+vocabulario
+sinónimo
+antonimo
+secuencia
+semejanza
+distancia
+optimización
+gradiente
+función de pérdida
+aprendizaje supervisado
+aprendizaje no supervisado
+transferencia de aprendizaje
+
+El modelo aprende de ejemplos y mejora con más datos.
+Más datos pueden ayudar a reducir el sobreajuste.
+La evaluación debe incluir métricas relevantes.
+Aumentar el vocabulario ayuda a la generalización.
+Preprocesa el texto antes de entrenar.
+Las palabras raras aparecen menos frecuentemente.
+Divide el corpus en entrenamiento, validación y prueba.
+Genera una predicción y compara con la etiqueta real.
+¿Cómo funciona la red neuronal en este ejemplo?
+¿Qué significa overfitting y cómo evitarlo?
+¡Excelente trabajo con el primer experimento!
+Prueba diferentes tasas de aprendizaje.
+Los datos deben estar balanceados cuando sea posible.
+Etiqueta oraciones según intención y sentimiento.
+Frase de ejemplo para clasificación de intención.
+Frase de ejemplo para análisis de sentimiento.
+Texto corto para pruebas rápidas.
+Otra frase sencilla para aumentar el corpus.
+Me gusta programar y experimentar con modelos.
+Hoy es un buen día para entrenar modelos.
+La velocidad de entrenamiento depende del hardware.
+Guarda los checkpoints durante el entrenamiento.
+Comprueba la convergencia antes de detener el entrenamiento.
+Usa técnicas de regularización si hay sobreajuste.
+Agrupa frases cortas y largas para mayor variedad.
+Incluye nombres, fechas y ubicaciones de ejemplo.
+Frases con símbolos y puntuación, por ejemplo: ¡Hola, mundo!
+Prueba con preguntas y respuestas cortas.
+Incluye comandos simples: "Genera una predicción".
+Ejemplo de diálogo: "Hola, ¿cómo estás?" — "Bien, gracias."
+Frases para reconocimiento de entidades: "Madrid es la capital." 
+Frases con errores tipográficos intencionales para robustez.
